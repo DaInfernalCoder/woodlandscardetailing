@@ -1,14 +1,20 @@
 {
   "config": {
-    "cleanUrls": true,
-    "trailingSlash": false,
     "headers": [
       {
         "source": "/(.*)",
         "headers": [
           {
+            "key": "Strict-Transport-Security",
+            "value": "max-age=31536000; includeSubDomains"
+          },
+          {
             "key": "X-Content-Type-Options",
             "value": "nosniff"
+          },
+          {
+            "key": "X-Frame-Options",
+            "value": "SAMEORIGIN"
           },
           {
             "key": "Referrer-Policy",
@@ -17,6 +23,10 @@
           {
             "key": "Permissions-Policy",
             "value": "camera=(), microphone=(), geolocation=()"
+          },
+          {
+            "key": "Content-Security-Policy",
+            "value": "default-src 'self'; script-src 'self' 'unsafe-inline' https://static.cloudflareinsights.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com data:; img-src 'self' data: https:; connect-src 'self' https://cloudflareinsights.com; frame-ancestors 'self'; base-uri 'self'; form-action 'self'"
           }
         ]
       },
@@ -62,9 +72,8 @@
     }
   ],
   "files": [
+    "/a369decfaa188d2ddc8e06e33dae1550.txt",
     "/about/index.html",
-    "/assets/clean-interior.jpg",
-    "/assets/dashboard-detail.jpg",
     "/assets/favicon.svg",
     "/assets/fonts/archivo-black.ttf",
     "/assets/fonts/ibm-plex-mono-500.ttf",
@@ -73,27 +82,46 @@
     "/assets/fonts/manrope-500.ttf",
     "/assets/fonts/manrope-600.ttf",
     "/assets/fonts/manrope-700.ttf",
-    "/assets/hero-foam-car.jpg",
-    "/assets/interior-finish.jpg",
+    "/assets/img/classic-headlight-lens-closeup-spring-tx.webp",
+    "/assets/img/cream-leather-interior-detail-spring-tx.webp",
+    "/assets/img/hand-cleaning-chrome-wheel-spring-tx.webp",
+    "/assets/img/machine-polishing-door-panel-spring-tx.webp",
+    "/assets/img/mobile-car-detailing-suv-foam-spring-tx.webp",
+    "/assets/img/soap-suds-window-hand-wash-spring-tx.webp",
     "/assets/logo.svg",
-    "/assets/polish-closeup.jpg",
-    "/assets/polishing-work.jpg",
-    "/assets/wheel-detail.jpg",
-    "/assets/wheel-suds.jpg",
+    "/blog/how-much-does-mobile-car-detailing-cost-spring-tx/index.html",
+    "/blog/index.html",
+    "/blog/pine-pollen-and-sap-on-your-car-spring-tx/index.html",
+    "/blog/when-to-polish-hazy-headlights-spring-tx/index.html",
     "/contact/index.html",
+    "/faq/index.html",
+    "/gallery/index.html",
     "/index.html",
     "/llms.txt",
-    "/portfolio-components.css",
-    "/portfolio-components.js",
+    "/locations/gleannloch-farms-tx/exterior-car-detailing-gleannloch-farms/index.html",
+    "/locations/gleannloch-farms-tx/headlight-restoration-gleannloch-farms/index.html",
+    "/locations/gleannloch-farms-tx/index.html",
+    "/locations/gleannloch-farms-tx/interior-car-detailing-gleannloch-farms/index.html",
+    "/locations/gleannloch-farms-tx/mobile-car-wash-gleannloch-farms/index.html",
+    "/locations/index.html",
+    "/locations/old-town-spring-tx/exterior-car-detailing-old-town-spring/index.html",
+    "/locations/old-town-spring-tx/headlight-restoration-old-town-spring/index.html",
+    "/locations/old-town-spring-tx/index.html",
+    "/locations/old-town-spring-tx/interior-car-detailing-old-town-spring/index.html",
+    "/locations/old-town-spring-tx/mobile-car-wash-old-town-spring/index.html",
+    "/locations/panther-creek-tx/exterior-car-detailing-panther-creek/index.html",
+    "/locations/panther-creek-tx/headlight-restoration-panther-creek/index.html",
+    "/locations/panther-creek-tx/index.html",
+    "/locations/panther-creek-tx/interior-car-detailing-panther-creek/index.html",
+    "/locations/panther-creek-tx/mobile-car-wash-panther-creek/index.html",
+    "/reviews/index.html",
     "/robots.txt",
-    "/script.js",
-    "/seo-pages.css",
     "/services/exterior-car-detailing/index.html",
     "/services/headlight-restoration/index.html",
     "/services/index.html",
     "/services/interior-car-detailing/index.html",
     "/services/mobile-car-wash/index.html",
-    "/sitemap.xml",
-    "/styles.css"
+    "/site.css",
+    "/sitemap.xml"
   ]
 }

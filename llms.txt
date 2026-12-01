@@ -1,27 +1,48 @@
-# Woodlands Mobile Car Detailing Car Detailing Houston
+# Woodlands Mobile Car Detailing
+> Mobile car detailing for drivers in Spring and the north Woodlands: interior detailing, exterior hand washes and headlight polishing at your driveway.
 
-> Appointment-based mobile car detailing in Spring, Texas.
-
-## Primary pages
-- [Homepage](https://woodlandscardetailing.shop/): Business, service, pricing, process, and contact information.
-- [Services](https://woodlandscardetailing.shop/#services): Interior, exterior, and complete vehicle detailing options.
-- [Local service information](https://woodlandscardetailing.shop/#local-detailing): How mobile detailing works in Spring.
-
-## Verified business facts
-- Business name: Woodlands Mobile Car Detailing Car Detailing Houston
-- Primary service area: Spring, Texas
+## Business facts
+- Business name: Woodlands Mobile Car Detailing
+- Address: 126 Wisteria Walk Cir, Spring, TX 77381
 - Telephone: +1 346-487-3778
-- Service: Appointment-based mobile car detailing
+- Service area: Panther Creek, Old Town Spring, Gleannloch Farms and the rest of The Woodlands area, Texas
+- Rates (Dec 2026): Basic Detail $200 (interior), Premium Detail $250 (interior, steam and extraction), Exterior Wash add-on $50
 - Booking: https://woodlandscardetailing.shop/scheduling
-- Google review profile: https://g.page/r/CbuWfKd7uhWBEBM/review
+- Google reviews: https://g.page/r/CbuWfKd7uhWBEBM/review
 
-<!-- SEO-NEXT:START -->
-## Expanded pages
+## Core pages
+- [Home](https://woodlandscardetailing.shop/)
 - [Services](https://woodlandscardetailing.shop/services/)
 - [Interior Car Detailing](https://woodlandscardetailing.shop/services/interior-car-detailing/)
 - [Exterior Car Detailing](https://woodlandscardetailing.shop/services/exterior-car-detailing/)
 - [Mobile Car Wash](https://woodlandscardetailing.shop/services/mobile-car-wash/)
 - [Headlight Restoration & Polishing](https://woodlandscardetailing.shop/services/headlight-restoration/)
-- [About](https://woodlandscardetailing.shop/about/)
-- [Contact](https://woodlandscardetailing.shop/contact/)
-<!-- SEO-NEXT:END -->
+- [Locations](https://woodlandscardetailing.shop/locations/)
+- [FAQ](https://woodlandscardetailing.shop/faq/)
+- [Reviews](https://woodlandscardetailing.shop/reviews/)
+- [Gallery](https://woodlandscardetailing.shop/gallery/)
+- [About](https://woodlandscardetailing.shop/about/) and [Contact](https://woodlandscardetailing.shop/contact/)
+
+## Areas
+- [Panther Creek](https://woodlandscardetailing.shop/locations/panther-creek-tx/)
+- [Old Town Spring](https://woodlandscardetailing.shop/locations/old-town-spring-tx/)
+- [Gleannloch Farms](https://woodlandscardetailing.shop/locations/gleannloch-farms-tx/)
+
+## Services by area
+- [Interior Car Detailing in Panther Creek](https://woodlandscardetailing.shop/locations/panther-creek-tx/interior-car-detailing-panther-creek/)
+- [Exterior Car Detailing in Panther Creek](https://woodlandscardetailing.shop/locations/panther-creek-tx/exterior-car-detailing-panther-creek/)
+- [Mobile Car Wash in Panther Creek](https://woodlandscardetailing.shop/locations/panther-creek-tx/mobile-car-wash-panther-creek/)
+- [Headlight Restoration & Polishing in Panther Creek](https://woodlandscardetailing.shop/locations/panther-creek-tx/headlight-restoration-panther-creek/)
+- [Interior Car Detailing in Old Town Spring](https://woodlandscardetailing.shop/locations/old-town-spring-tx/interior-car-detailing-old-town-spring/)
+- [Exterior Car Detailing in Old Town Spring](https://woodlandscardetailing.shop/locations/old-town-spring-tx/exterior-car-detailing-old-town-spring/)
+- [Mobile Car Wash in Old Town Spring](https://woodlandscardetailing.shop/locations/old-town-spring-tx/mobile-car-wash-old-town-spring/)
+- [Headlight Restoration & Polishing in Old Town Spring](https://woodlandscardetailing.shop/locations/old-town-spring-tx/headlight-restoration-old-town-spring/)
+- [Interior Car Detailing in Gleannloch Farms](https://woodlandscardetailing.shop/locations/gleannloch-farms-tx/interior-car-detailing-gleannloch-farms/)
+- [Exterior Car Detailing in Gleannloch Farms](https://woodlandscardetailing.shop/locations/gleannloch-farms-tx/exterior-car-detailing-gleannloch-farms/)
+- [Mobile Car Wash in Gleannloch Farms](https://woodlandscardetailing.shop/locations/gleannloch-farms-tx/mobile-car-wash-gleannloch-farms/)
+- [Headlight Restoration & Polishing in Gleannloch Farms](https://woodlandscardetailing.shop/locations/gleannloch-farms-tx/headlight-restoration-gleannloch-farms/)
+
+## Guides
+- [What mobile car detailing costs in Spring, TX](https://woodlandscardetailing.shop/blog/how-much-does-mobile-car-detailing-cost-spring-tx/): What mobile car detailing costs in Spring, TX: $200 Basic, $250 Premium and a $50 exterior add-on, plus what changes the plan.
+- [Pine pollen and tree sap: protecting your car in Spring](https://woodlandscardetailing.shop/blog/pine-pollen-and-sap-on-your-car-spring-tx/): Pine pollen, tree sap and storm grime: how they affect car paint in Spring, TX and the simple routine that keeps your finish in good shape.
+- [Hazy headlights: when to polish and when to replace](https://woodlandscardetailing.shop/blog/when-to-polish-hazy-headlights-spring-tx/): Hazy or yellowed headlights in Spring, TX: why they happen, how polishing helps and the signs a lens needs replacement instead.
